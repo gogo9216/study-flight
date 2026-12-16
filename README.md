@@ -6,7 +6,7 @@
 
 ## 다운로드
 
-**[StudyFlight-1.0.apk 내려받기](https://github.com/gogo9216/study-flight/releases/latest/download/StudyFlight-1.0.apk)**
+**[StudyFlight-1.0.apk 내려받기](https://github.com/gogo9216/study-flight/raw/main/StudyFlight-1.0.apk)**
 
 Android 8.0 이상에서 설치할 수 있어요.
 
